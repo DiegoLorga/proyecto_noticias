@@ -1,0 +1,13 @@
+{
+  "modelo": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+  "dimension": 768,
+  "max_seq_length": 128,
+  "normalizados": true,
+  "titulos": "texto original del título",
+  "contenidos": {
+    "estrategia": "promedio de fragmentos",
+    "palabras_por_fragmento": 80,
+    "max_fragmentos": 12,
+    "limpieza_previa": "quitar_ruido (HTML, URLs, espacios)"
+  }
+}

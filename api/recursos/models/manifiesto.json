@@ -1,0 +1,53 @@
+{
+  "proyecto": "Relaciones semánticas y agrupación de noticias (MLSUM es, El País)",
+  "fecha_exportacion": "2026-12-13 03:58",
+  "noticias": 1200,
+  "categorias": [
+    "cultura",
+    "economia",
+    "politica",
+    "sociedad"
+  ],
+  "modelo_embeddings": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+  "dimension_embeddings": 768,
+  "dimension_word2vec": 100,
+  "agrupamiento": {
+    "k": 4,
+    "representacion": "Embeddings contenidos",
+    "enlace_jerarquico": "ward"
+  },
+  "archivos": {
+    "models/word2vec_noticias.model": "Word2Vec completo (permite seguir entrenando)",
+    "models/word2vec_noticias.kv": "Vectores de palabras (lo que usa la API)",
+    "models/config_embeddings.json": "Nombre del modelo Sentence Transformers y estrategia de fragmentos",
+    "models/emb_titulos.npy": "Matriz de embeddings de títulos",
+    "models/emb_contenidos.npy": "Matriz de embeddings de contenidos",
+    "models/metadatos_noticias.parquet": "id, título, contenido, categoría, fecha, fuente, url (mismo orden que las matrices)",
+    "models/vectorizador_tfidf_contenido.joblib": "Vectorizador TF-IDF de contenidos",
+    "models/matriz_tfidf_contenido.npz": "Matriz TF-IDF de contenidos",
+    "models/terminos_por_categoria.json": "Términos representativos por categoría (servicio 6.1)",
+    "models/vectorizador_tfidf_titulos.joblib": "Vectorizador TF-IDF de títulos (línea base)",
+    "models/matriz_tfidf_titulos.npz": "Matriz TF-IDF de títulos",
+    "models/umbrales_similitud.json": "Percentiles de similitud (umbral del grafo, 7.3)",
+    "models/clusters_kmeans.json": "Grupos K-means + coordenadas PCA (servicio 6.7)",
+    "models/clusters_jerarquico.json": "Grupos jerárquicos + coordenadas PCA (servicio 6.8)",
+    "models/centroides_kmeans.npy": "Centroides K-means (768 dim.)",
+    "models/centroides_jerarquico.npy": "Centroides del jerárquico (768 dim.)",
+    "models/kmeans_final.joblib": "Modelo K-means para asignar grupo a noticias nuevas",
+    "models/pca_2d.joblib": "PCA para ubicar noticias nuevas en el plano (7.2)"
+  },
+  "versiones": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "pyarrow": "23.0.1",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.6.0",
+    "gensim": "4.4.0",
+    "sentence-transformers": "5.7.0",
+    "transformers": "5.24.1",
+    "torch": "2.14.1+cu130",
+    "spacy": "3.8.18",
+    "wordcloud": "1.9.6"
+  }
+}

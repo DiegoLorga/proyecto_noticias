@@ -1,0 +1,21 @@
+services:
+  api:
+    build: ./api
+    container_name: noticias-api
+    ports:
+      - "8000:8000"            # API y documentación: http://localhost:8000/docs
+    volumes:
+      # Contenido de resultados_5_7.zip (models/, figuras/, data/). Se monta en lugar de copiarse:
+      # si vuelves a exportar desde Colab, basta con reiniciar el contenedor (no hay que reconstruir).
+      - ./api/recursos:/app/recursos:ro
+    restart: unless-stopped
+
+  web:
+    build: ./web
+    container_name: noticias-web
+    ports:
+      - "8080:80"              # Aplicación web: http://localhost:8080
+    depends_on:
+      api:
+        condition: service_healthy   # espera a que la API termine de cargar los modelos
+    restart: unless-stopped

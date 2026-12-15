@@ -1,0 +1,15 @@
+# Dependencias para correr las pruebas FUERA de Docker (no necesitan PyTorch ni el modelo de 1.1 GB:
+# conftest.py sustituye Sentence Transformers por un codificador falso).
+#   pip install -r tests/requirements-pruebas.txt
+#   python -m pytest -q
+numpy==2.4.6
+pandas==2.2.3
+pyarrow==23.0.1
+scipy==1.16.3
+scikit-learn==1.6.1
+joblib==1.6.0
+gensim==4.4.0
+wordcloud==1.9.6
+fastapi==0.115.*
+httpx
+pytest

@@ -1,0 +1,6 @@
+# No copiar a la imagen: los datos se montan como volumen y las pruebas no hacen falta en producción
+recursos/
+tests/
+__pycache__/
+*.pyc
+.pytest_cache/

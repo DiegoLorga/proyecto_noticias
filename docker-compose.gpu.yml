@@ -1,0 +1,24 @@
+# Complemento OPCIONAL para usar una GPU NVIDIA. Se combina con docker-compose.yml:
+#
+#   docker compose -f docker-compose.yml -f docker-compose.gpu.yml up --build
+#
+# Sin este archivo (docker compose up --build) todo funciona con CPU en cualquier computadora.
+#
+# TORCH_INDEX debe corresponder a tu controlador NVIDIA. Ejecuta `nvidia-smi` en Windows y mira "CUDA Version"
+# (arriba a la derecha):
+#   13.0 o mayor  → cu130   (la misma que usó Colab)
+#   12.8 a 12.9   → cu128
+services:
+  api:
+    image: proyecto_noticias-api-gpu        # imagen aparte: no sobrescribe la versión CPU
+    build:
+      context: ./api
+      args:
+        TORCH_INDEX: cu130
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]

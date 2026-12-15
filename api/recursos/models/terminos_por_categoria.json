@@ -1,0 +1,3210 @@
+{
+  "cultura": [
+    {
+      "termino": "película",
+      "importancia": 0.02982
+    },
+    {
+      "termino": "año",
+      "importancia": 0.02415
+    },
+    {
+      "termino": "obra",
+      "importancia": 0.02409
+    },
+    {
+      "termino": "libro",
+      "importancia": 0.02164
+    },
+    {
+      "termino": "artista",
+      "importancia": 0.0198
+    },
+    {
+      "termino": "historia",
+      "importancia": 0.01923
+    },
+    {
+      "termino": "vida",
+      "importancia": 0.01919
+    },
+    {
+      "termino": "mundo",
+      "importancia": 0.01834
+    },
+    {
+      "termino": "personaje",
+      "importancia": 0.01735
+    },
+    {
+      "termino": "cine",
+      "importancia": 0.01706
+    },
+    {
+      "termino": "música",
+      "importancia": 0.01592
+    },
+    {
+      "termino": "festival",
+      "importancia": 0.01583
+    },
+    {
+      "termino": "canción",
+      "importancia": 0.01507
+    },
+    {
+      "termino": "premio",
+      "importancia": 0.015
+    },
+    {
+      "termino": "tiempo",
+      "importancia": 0.01441
+    },
+    {
+      "termino": "español",
+      "importancia": 0.01438
+    },
+    {
+      "termino": "escribir",
+      "importancia": 0.01396
+    },
+    {
+      "termino": "gente",
+      "importancia": 0.01377
+    },
+    {
+      "termino": "arte",
+      "importancia": 0.01362
+    },
+    {
+      "termino": "vivir",
+      "importancia": 0.0136
+    },
+    {
+      "termino": "cosa",
+      "importancia": 0.01358
+    },
+    {
+      "termino": "director",
+      "importancia": 0.01354
+    },
+    {
+      "termino": "querer",
+      "importancia": 0.01318
+    },
+    {
+      "termino": "momento",
+      "importancia": 0.01317
+    },
+    {
+      "termino": "público",
+      "importancia": 0.01305
+    },
+    {
+      "termino": "siglo",
+      "importancia": 0.01303
+    },
+    {
+      "termino": "novela",
+      "importancia": 0.01298
+    },
+    {
+      "termino": "llegar",
+      "importancia": 0.01277
+    },
+    {
+      "termino": "trabajo",
+      "importancia": 0.01277
+    },
+    {
+      "termino": "convertir",
+      "importancia": 0.01257
+    },
+    {
+      "termino": "autor",
+      "importancia": 0.01248
+    },
+    {
+      "termino": "pasar",
+      "importancia": 0.0124
+    },
+    {
+      "termino": "museo",
+      "importancia": 0.01232
+    },
+    {
+      "termino": "guerra",
+      "importancia": 0.0123
+    },
+    {
+      "termino": "país",
+      "importancia": 0.01227
+    },
+    {
+      "termino": "volver",
+      "importancia": 0.01218
+    },
+    {
+      "termino": "cultura",
+      "importancia": 0.01206
+    },
+    {
+      "termino": "escritor",
+      "importancia": 0.01182
+    },
+    {
+      "termino": "casa",
+      "importancia": 0.01178
+    },
+    {
+      "termino": "lugar",
+      "importancia": 0.01178
+    },
+    {
+      "termino": "hombre",
+      "importancia": 0.01177
+    },
+    {
+      "termino": "disco",
+      "importancia": 0.01175
+    },
+    {
+      "termino": "ciudad",
+      "importancia": 0.01153
+    },
+    {
+      "termino": "pensar",
+      "importancia": 0.01145
+    },
+    {
+      "termino": "mujer",
+      "importancia": 0.01141
+    },
+    {
+      "termino": "amigo",
+      "importancia": 0.0114
+    },
+    {
+      "termino": "acabar",
+      "importancia": 0.01139
+    },
+    {
+      "termino": "hijo",
+      "importancia": 0.01122
+    },
+    {
+      "termino": "recordar",
+      "importancia": 0.01112
+    },
+    {
+      "termino": "salir",
+      "importancia": 0.01111
+    },
+    {
+      "termino": "relato",
+      "importancia": 0.0111
+    },
+    {
+      "termino": "género",
+      "importancia": 0.01088
+    },
+    {
+      "termino": "contar",
+      "importancia": 0.01083
+    },
+    {
+      "termino": "españa",
+      "importancia": 0.01081
+    },
+    {
+      "termino": "joven",
+      "importancia": 0.01077
+    },
+    {
+      "termino": "imagen",
+      "importancia": 0.0107
+    },
+    {
+      "termino": "negro",
+      "importancia": 0.01065
+    },
+    {
+      "termino": "sentir",
+      "importancia": 0.01058
+    },
+    {
+      "termino": "encontrar",
+      "importancia": 0.01049
+    },
+    {
+      "termino": "nombre",
+      "importancia": 0.01045
+    },
+    {
+      "termino": "éxito",
+      "importancia": 0.01026
+    },
+    {
+      "termino": "literatura",
+      "importancia": 0.01019
+    },
+    {
+      "termino": "minuto",
+      "importancia": 0.01016
+    },
+    {
+      "termino": "musical",
+      "importancia": 0.01015
+    },
+    {
+      "termino": "dejar",
+      "importancia": 0.01012
+    },
+    {
+      "termino": "padre",
+      "importancia": 0.01011
+    },
+    {
+      "termino": "amor",
+      "importancia": 0.01011
+    },
+    {
+      "termino": "edición",
+      "importancia": 0.01009
+    },
+    {
+      "termino": "venir",
+      "importancia": 0.01009
+    },
+    {
+      "termino": "madrid",
+      "importancia": 0.01008
+    },
+    {
+      "termino": "época",
+      "importancia": 0.01008
+    },
+    {
+      "termino": "banda",
+      "importancia": 0.01007
+    },
+    {
+      "termino": "hablar",
+      "importancia": 0.01002
+    },
+    {
+      "termino": "forma",
+      "importancia": 0.00999
+    },
+    {
+      "termino": "intérprete",
+      "importancia": 0.00996
+    },
+    {
+      "termino": "noche",
+      "importancia": 0.00991
+    },
+    {
+      "termino": "protagonista",
+      "importancia": 0.00978
+    },
+    {
+      "termino": "teatro",
+      "importancia": 0.00975
+    },
+    {
+      "termino": "voz",
+      "importancia": 0.00974
+    },
+    {
+      "termino": "quedar",
+      "importancia": 0.00974
+    },
+    {
+      "termino": "morir",
+      "importancia": 0.00969
+    },
+    {
+      "termino": "espectador",
+      "importancia": 0.00964
+    },
+    {
+      "termino": "espacio",
+      "importancia": 0.00962
+    },
+    {
+      "termino": "explicar",
+      "importancia": 0.0096
+    },
+    {
+      "termino": "cineasta",
+      "importancia": 0.00955
+    },
+    {
+      "termino": "parecer",
+      "importancia": 0.00954
+    },
+    {
+      "termino": "persona",
+      "importancia": 0.00953
+    },
+    {
+      "termino": "década",
+      "importancia": 0.00951
+    },
+    {
+      "termino": "clásico",
+      "importancia": 0.0095
+    },
+    {
+      "termino": "cambiar",
+      "importancia": 0.00947
+    },
+    {
+      "termino": "niño",
+      "importancia": 0.00945
+    },
+    {
+      "termino": "actor",
+      "importancia": 0.00938
+    },
+    {
+      "termino": "cultural",
+      "importancia": 0.00937
+    },
+    {
+      "termino": "muerte",
+      "importancia": 0.00936
+    },
+    {
+      "termino": "publicar",
+      "importancia": 0.00934
+    },
+    {
+      "termino": "pequeño",
+      "importancia": 0.00934
+    },
+    {
+      "termino": "dirección",
+      "importancia": 0.00931
+    },
+    {
+      "termino": "serie",
+      "importancia": 0.00929
+    },
+    {
+      "termino": "llamar",
+      "importancia": 0.00924
+    },
+    {
+      "termino": "idea",
+      "importancia": 0.00922
+    },
+    {
+      "termino": "carrera",
+      "importancia": 0.0092
+    },
+    {
+      "termino": "presentar",
+      "importancia": 0.00916
+    },
+    {
+      "termino": "toro",
+      "importancia": 0.00912
+    },
+    {
+      "termino": "realidad",
+      "importancia": 0.00912
+    },
+    {
+      "termino": "hora",
+      "importancia": 0.0091
+    },
+    {
+      "termino": "tipo",
+      "importancia": 0.00908
+    },
+    {
+      "termino": "empezar",
+      "importancia": 0.009
+    },
+    {
+      "termino": "gustar",
+      "importancia": 0.00895
+    },
+    {
+      "termino": "concierto",
+      "importancia": 0.00887
+    },
+    {
+      "termino": "aparecer",
+      "importancia": 0.00881
+    },
+    {
+      "termino": "maestro",
+      "importancia": 0.00876
+    },
+    {
+      "termino": "madre",
+      "importancia": 0.00875
+    },
+    {
+      "termino": "tocar",
+      "importancia": 0.00862
+    },
+    {
+      "termino": "pieza",
+      "importancia": 0.00861
+    },
+    {
+      "termino": "escenario",
+      "importancia": 0.00856
+    },
+    {
+      "termino": "tema",
+      "importancia": 0.00852
+    },
+    {
+      "termino": "perder",
+      "importancia": 0.0085
+    },
+    {
+      "termino": "espectáculo",
+      "importancia": 0.00849
+    },
+    {
+      "termino": "sala",
+      "importancia": 0.00846
+    },
+    {
+      "termino": "buscar",
+      "importancia": 0.00845
+    },
+    {
+      "termino": "entender",
+      "importancia": 0.00837
+    },
+    {
+      "termino": "mostrar",
+      "importancia": 0.00835
+    },
+    {
+      "termino": "trabajar",
+      "importancia": 0.00828
+    },
+    {
+      "termino": "leer",
+      "importancia": 0.00828
+    },
+    {
+      "termino": "foto",
+      "importancia": 0.00825
+    },
+    {
+      "termino": "david",
+      "importancia": 0.00825
+    },
+    {
+      "termino": "palabra",
+      "importancia": 0.0082
+    },
+    {
+      "termino": "editorial",
+      "importancia": 0.00817
+    },
+    {
+      "termino": "real",
+      "importancia": 0.00816
+    },
+    {
+      "termino": "seguir",
+      "importancia": 0.00815
+    },
+    {
+      "termino": "internacional",
+      "importancia": 0.00814
+    },
+    {
+      "termino": "importante",
+      "importancia": 0.00811
+    },
+    {
+      "termino": "nacer",
+      "importancia": 0.00811
+    },
+    {
+      "termino": "entrar",
+      "importancia": 0.00806
+    },
+    {
+      "termino": "preguntar",
+      "importancia": 0.00805
+    },
+    {
+      "termino": "recibir",
+      "importancia": 0.00801
+    },
+    {
+      "termino": "blanco",
+      "importancia": 0.00797
+    },
+    {
+      "termino": "vídeo",
+      "importancia": 0.00797
+    },
+    {
+      "termino": "duración",
+      "importancia": 0.00792
+    },
+    {
+      "termino": "cuyo",
+      "importancia": 0.00791
+    },
+    {
+      "termino": "único",
+      "importancia": 0.00787
+    },
+    {
+      "termino": "exposición",
+      "importancia": 0.00782
+    },
+    {
+      "termino": "pueblo",
+      "importancia": 0.0078
+    },
+    {
+      "termino": "juan",
+      "importancia": 0.00779
+    },
+    {
+      "termino": "estudio",
+      "importancia": 0.00779
+    },
+    {
+      "termino": "garcía",
+      "importancia": 0.00779
+    },
+    {
+      "termino": "lograr",
+      "importancia": 0.00773
+    },
+    {
+      "termino": "ocurrir",
+      "importancia": 0.00771
+    },
+    {
+      "termino": "estrenar",
+      "importancia": 0.0077
+    },
+    {
+      "termino": "feria",
+      "importancia": 0.00769
+    },
+    {
+      "termino": "antonio",
+      "importancia": 0.00766
+    },
+    {
+      "termino": "escuchar",
+      "importancia": 0.00765
+    },
+    {
+      "termino": "verano",
+      "importancia": 0.00765
+    },
+    {
+      "termino": "san",
+      "importancia": 0.00765
+    },
+    {
+      "termino": "mano",
+      "importancia": 0.00763
+    },
+    {
+      "termino": "nacional",
+      "importancia": 0.00756
+    },
+    {
+      "termino": "antiguo",
+      "importancia": 0.00755
+    },
+    {
+      "termino": "proyecto",
+      "importancia": 0.00748
+    },
+    {
+      "termino": "artístico",
+      "importancia": 0.00744
+    },
+    {
+      "termino": "descubrir",
+      "importancia": 0.00744
+    },
+    {
+      "termino": "contemporáneo",
+      "importancia": 0.00744
+    },
+    {
+      "termino": "grupo",
+      "importancia": 0.00742
+    },
+    {
+      "termino": "figura",
+      "importancia": 0.0074
+    },
+    {
+      "termino": "crear",
+      "importancia": 0.00738
+    },
+    {
+      "termino": "estrella",
+      "importancia": 0.00732
+    },
+    {
+      "termino": "sentido",
+      "importancia": 0.00729
+    },
+    {
+      "termino": "mirar",
+      "importancia": 0.00729
+    },
+    {
+      "termino": "méxico",
+      "importancia": 0.00725
+    },
+    {
+      "termino": "ganar",
+      "importancia": 0.00721
+    },
+    {
+      "termino": "tráiler",
+      "importancia": 0.00715
+    },
+    {
+      "termino": "semana",
+      "importancia": 0.00715
+    },
+    {
+      "termino": "distinto",
+      "importancia": 0.00712
+    },
+    {
+      "termino": "camino",
+      "importancia": 0.00712
+    },
+    {
+      "termino": "lengua",
+      "importancia": 0.00711
+    },
+    {
+      "termino": "texto",
+      "importancia": 0.00709
+    },
+    {
+      "termino": "viaje",
+      "importancia": 0.00707
+    },
+    {
+      "termino": "título",
+      "importancia": 0.00705
+    },
+    {
+      "termino": "social",
+      "importancia": 0.00705
+    },
+    {
+      "termino": "york",
+      "importancia": 0.00704
+    },
+    {
+      "termino": "colección",
+      "importancia": 0.00704
+    },
+    {
+      "termino": "generación",
+      "importancia": 0.00704
+    },
+    {
+      "termino": "muestra",
+      "importancia": 0.00701
+    },
+    {
+      "termino": "fondo",
+      "importancia": 0.00695
+    },
+    {
+      "termino": "papel",
+      "importancia": 0.00695
+    },
+    {
+      "termino": "comedia",
+      "importancia": 0.00693
+    },
+    {
+      "termino": "abrir",
+      "importancia": 0.00693
+    },
+    {
+      "termino": "centro",
+      "importancia": 0.00691
+    },
+    {
+      "termino": "permitir",
+      "importancia": 0.0069
+    },
+    {
+      "termino": "político",
+      "importancia": 0.0069
+    },
+    {
+      "termino": "rock",
+      "importancia": 0.00688
+    },
+    {
+      "termino": "juego",
+      "importancia": 0.00686
+    },
+    {
+      "termino": "humano",
+      "importancia": 0.00678
+    },
+    {
+      "termino": "crítica",
+      "importancia": 0.00678
+    },
+    {
+      "termino": "tomar",
+      "importancia": 0.00677
+    },
+    {
+      "termino": "lectura",
+      "importancia": 0.00676
+    },
+    {
+      "termino": "cantante",
+      "importancia": 0.00676
+    },
+    {
+      "termino": "ojo",
+      "importancia": 0.00674
+    },
+    {
+      "termino": "personal",
+      "importancia": 0.00672
+    },
+    {
+      "termino": "luis",
+      "importancia": 0.00667
+    },
+    {
+      "termino": "conocido",
+      "importancia": 0.00667
+    }
+  ],
+  "economia": [
+    {
+      "termino": "millón",
+      "importancia": 0.04088
+    },
+    {
+      "termino": "euros",
+      "importancia": 0.03501
+    },
+    {
+      "termino": "empresa",
+      "importancia": 0.03268
+    },
+    {
+      "termino": "año",
+      "importancia": 0.03077
+    },
+    {
+      "termino": "mercado",
+      "importancia": 0.03049
+    },
+    {
+      "termino": "compañía",
+      "importancia": 0.02701
+    },
+    {
+      "termino": "banco",
+      "importancia": 0.02402
+    },
+    {
+      "termino": "crecimiento",
+      "importancia": 0.02369
+    },
+    {
+      "termino": "sector",
+      "importancia": 0.02356
+    },
+    {
+      "termino": "españa",
+      "importancia": 0.02272
+    },
+    {
+      "termino": "economía",
+      "importancia": 0.02261
+    },
+    {
+      "termino": "inversión",
+      "importancia": 0.02241
+    },
+    {
+      "termino": "precio",
+      "importancia": 0.02235
+    },
+    {
+      "termino": "venta",
+      "importancia": 0.02086
+    },
+    {
+      "termino": "financiero",
+      "importancia": 0.02047
+    },
+    {
+      "termino": "país",
+      "importancia": 0.0204
+    },
+    {
+      "termino": "comercial",
+      "importancia": 0.02019
+    },
+    {
+      "termino": "negocio",
+      "importancia": 0.01965
+    },
+    {
+      "termino": "español",
+      "importancia": 0.01907
+    },
+    {
+      "termino": "económico",
+      "importancia": 0.01795
+    },
+    {
+      "termino": "servicio",
+      "importancia": 0.01747
+    },
+    {
+      "termino": "cliente",
+      "importancia": 0.01722
+    },
+    {
+      "termino": "crecer",
+      "importancia": 0.01716
+    },
+    {
+      "termino": "mes",
+      "importancia": 0.01687
+    },
+    {
+      "termino": "tipo",
+      "importancia": 0.01651
+    },
+    {
+      "termino": "deuda",
+      "importancia": 0.01633
+    },
+    {
+      "termino": "caso",
+      "importancia": 0.01606
+    },
+    {
+      "termino": "coste",
+      "importancia": 0.01602
+    },
+    {
+      "termino": "valor",
+      "importancia": 0.01601
+    },
+    {
+      "termino": "suponer",
+      "importancia": 0.01581
+    },
+    {
+      "termino": "beneficio",
+      "importancia": 0.01562
+    },
+    {
+      "termino": "producto",
+      "importancia": 0.0156
+    },
+    {
+      "termino": "europeo",
+      "importancia": 0.01537
+    },
+    {
+      "termino": "grupo",
+      "importancia": 0.01508
+    },
+    {
+      "termino": "dato",
+      "importancia": 0.01506
+    },
+    {
+      "termino": "aumentar",
+      "importancia": 0.01494
+    },
+    {
+      "termino": "principal",
+      "importancia": 0.01489
+    },
+    {
+      "termino": "pagar",
+      "importancia": 0.01448
+    },
+    {
+      "termino": "fondo",
+      "importancia": 0.01441
+    },
+    {
+      "termino": "cifra",
+      "importancia": 0.01435
+    },
+    {
+      "termino": "cambio",
+      "importancia": 0.01429
+    },
+    {
+      "termino": "reducir",
+      "importancia": 0.01424
+    },
+    {
+      "termino": "resultado",
+      "importancia": 0.01415
+    },
+    {
+      "termino": "entidad",
+      "importancia": 0.01408
+    },
+    {
+      "termino": "capital",
+      "importancia": 0.01407
+    },
+    {
+      "termino": "ingreso",
+      "importancia": 0.01402
+    },
+    {
+      "termino": "europa",
+      "importancia": 0.01391
+    },
+    {
+      "termino": "caída",
+      "importancia": 0.01378
+    },
+    {
+      "termino": "china",
+      "importancia": 0.01374
+    },
+    {
+      "termino": "trimestre",
+      "importancia": 0.01372
+    },
+    {
+      "termino": "gobierno",
+      "importancia": 0.01358
+    },
+    {
+      "termino": "alcanzar",
+      "importancia": 0.01351
+    },
+    {
+      "termino": "llegar",
+      "importancia": 0.01349
+    },
+    {
+      "termino": "política",
+      "importancia": 0.01343
+    },
+    {
+      "termino": "gasto",
+      "importancia": 0.01343
+    },
+    {
+      "termino": "comercio",
+      "importancia": 0.01332
+    },
+    {
+      "termino": "marca",
+      "importancia": 0.01313
+    },
+    {
+      "termino": "empleo",
+      "importancia": 0.01307
+    },
+    {
+      "termino": "plan",
+      "importancia": 0.01304
+    },
+    {
+      "termino": "público",
+      "importancia": 0.01304
+    },
+    {
+      "termino": "permitir",
+      "importancia": 0.01298
+    },
+    {
+      "termino": "plazo",
+      "importancia": 0.01288
+    },
+    {
+      "termino": "internacional",
+      "importancia": 0.01287
+    },
+    {
+      "termino": "interés",
+      "importancia": 0.01277
+    },
+    {
+      "termino": "objetivo",
+      "importancia": 0.01273
+    },
+    {
+      "termino": "crisis",
+      "importancia": 0.01264
+    },
+    {
+      "termino": "dólares",
+      "importancia": 0.0126
+    },
+    {
+      "termino": "operación",
+      "importancia": 0.01253
+    },
+    {
+      "termino": "aumento",
+      "importancia": 0.01245
+    },
+    {
+      "termino": "tiempo",
+      "importancia": 0.01242
+    },
+    {
+      "termino": "presidente",
+      "importancia": 0.01238
+    },
+    {
+      "termino": "periodo",
+      "importancia": 0.01226
+    },
+    {
+      "termino": "explicar",
+      "importancia": 0.01223
+    },
+    {
+      "termino": "activo",
+      "importancia": 0.01211
+    },
+    {
+      "termino": "impuesto",
+      "importancia": 0.0121
+    },
+    {
+      "termino": "impacto",
+      "importancia": 0.0121
+    },
+    {
+      "termino": "social",
+      "importancia": 0.01205
+    },
+    {
+      "termino": "importante",
+      "importancia": 0.01204
+    },
+    {
+      "termino": "alto",
+      "importancia": 0.01204
+    },
+    {
+      "termino": "inversor",
+      "importancia": 0.01188
+    },
+    {
+      "termino": "futuro",
+      "importancia": 0.01185
+    },
+    {
+      "termino": "demanda",
+      "importancia": 0.01185
+    },
+    {
+      "termino": "fiscal",
+      "importancia": 0.01184
+    },
+    {
+      "termino": "mundo",
+      "importancia": 0.01183
+    },
+    {
+      "termino": "medida",
+      "importancia": 0.01181
+    },
+    {
+      "termino": "esperar",
+      "importancia": 0.01181
+    },
+    {
+      "termino": "unidos",
+      "importancia": 0.01168
+    },
+    {
+      "termino": "punto",
+      "importancia": 0.01161
+    },
+    {
+      "termino": "compra",
+      "importancia": 0.01157
+    },
+    {
+      "termino": "mantener",
+      "importancia": 0.01155
+    },
+    {
+      "termino": "unido",
+      "importancia": 0.01154
+    },
+    {
+      "termino": "capacidad",
+      "importancia": 0.01153
+    },
+    {
+      "termino": "señalar",
+      "importancia": 0.0115
+    },
+    {
+      "termino": "consejero",
+      "importancia": 0.01149
+    },
+    {
+      "termino": "negativo",
+      "importancia": 0.01135
+    },
+    {
+      "termino": "número",
+      "importancia": 0.01132
+    },
+    {
+      "termino": "general",
+      "importancia": 0.0113
+    },
+    {
+      "termino": "nivel",
+      "importancia": 0.01129
+    },
+    {
+      "termino": "dinero",
+      "importancia": 0.01124
+    },
+    {
+      "termino": "sistema",
+      "importancia": 0.01124
+    },
+    {
+      "termino": "rentabilidad",
+      "importancia": 0.01121
+    },
+    {
+      "termino": "global",
+      "importancia": 0.01121
+    },
+    {
+      "termino": "problema",
+      "importancia": 0.0112
+    },
+    {
+      "termino": "nacional",
+      "importancia": 0.01118
+    },
+    {
+      "termino": "delegado",
+      "importancia": 0.01117
+    },
+    {
+      "termino": "reino",
+      "importancia": 0.01115
+    },
+    {
+      "termino": "industria",
+      "importancia": 0.01115
+    },
+    {
+      "termino": "pib",
+      "importancia": 0.01115
+    },
+    {
+      "termino": "director",
+      "importancia": 0.01114
+    },
+    {
+      "termino": "deber",
+      "importancia": 0.0111
+    },
+    {
+      "termino": "trabajador",
+      "importancia": 0.01108
+    },
+    {
+      "termino": "seguir",
+      "importancia": 0.01104
+    },
+    {
+      "termino": "forma",
+      "importancia": 0.011
+    },
+    {
+      "termino": "exportación",
+      "importancia": 0.01097
+    },
+    {
+      "termino": "informe",
+      "importancia": 0.0109
+    },
+    {
+      "termino": "madrid",
+      "importancia": 0.0109
+    },
+    {
+      "termino": "mundial",
+      "importancia": 0.01089
+    },
+    {
+      "termino": "incremento",
+      "importancia": 0.01085
+    },
+    {
+      "termino": "trabajo",
+      "importancia": 0.01083
+    },
+    {
+      "termino": "tasa",
+      "importancia": 0.01078
+    },
+    {
+      "termino": "vivienda",
+      "importancia": 0.01076
+    },
+    {
+      "termino": "incluir",
+      "importancia": 0.01074
+    },
+    {
+      "termino": "comprar",
+      "importancia": 0.0107
+    },
+    {
+      "termino": "oferta",
+      "importancia": 0.01068
+    },
+    {
+      "termino": "riesgo",
+      "importancia": 0.01065
+    },
+    {
+      "termino": "renta",
+      "importancia": 0.0106
+    },
+    {
+      "termino": "frente",
+      "importancia": 0.0106
+    },
+    {
+      "termino": "firma",
+      "importancia": 0.01056
+    },
+    {
+      "termino": "ejemplo",
+      "importancia": 0.01056
+    },
+    {
+      "termino": "modelo",
+      "importancia": 0.01056
+    },
+    {
+      "termino": "apuntar",
+      "importancia": 0.01055
+    },
+    {
+      "termino": "comisión",
+      "importancia": 0.01054
+    },
+    {
+      "termino": "actividad",
+      "importancia": 0.01053
+    },
+    {
+      "termino": "decisión",
+      "importancia": 0.01052
+    },
+    {
+      "termino": "superar",
+      "importancia": 0.01035
+    },
+    {
+      "termino": "actual",
+      "importancia": 0.01035
+    },
+    {
+      "termino": "vender",
+      "importancia": 0.01032
+    },
+    {
+      "termino": "destacar",
+      "importancia": 0.0103
+    },
+    {
+      "termino": "directivo",
+      "importancia": 0.01021
+    },
+    {
+      "termino": "generar",
+      "importancia": 0.0102
+    },
+    {
+      "termino": "seguridad",
+      "importancia": 0.01014
+    },
+    {
+      "termino": "estadounidense",
+      "importancia": 0.01012
+    },
+    {
+      "termino": "trabajar",
+      "importancia": 0.01012
+    },
+    {
+      "termino": "producir",
+      "importancia": 0.01009
+    },
+    {
+      "termino": "situación",
+      "importancia": 0.01009
+    },
+    {
+      "termino": "momento",
+      "importancia": 0.01007
+    },
+    {
+      "termino": "central",
+      "importancia": 0.00998
+    },
+    {
+      "termino": "anual",
+      "importancia": 0.00996
+    },
+    {
+      "termino": "bce",
+      "importancia": 0.00996
+    },
+    {
+      "termino": "información",
+      "importancia": 0.00994
+    },
+    {
+      "termino": "ofrecer",
+      "importancia": 0.00986
+    },
+    {
+      "termino": "acción",
+      "importancia": 0.00984
+    },
+    {
+      "termino": "proyecto",
+      "importancia": 0.00981
+    },
+    {
+      "termino": "red",
+      "importancia": 0.00979
+    },
+    {
+      "termino": "efecto",
+      "importancia": 0.00969
+    },
+    {
+      "termino": "asegurar",
+      "importancia": 0.00968
+    },
+    {
+      "termino": "persona",
+      "importancia": 0.00967
+    },
+    {
+      "termino": "pago",
+      "importancia": 0.00963
+    },
+    {
+      "termino": "británico",
+      "importancia": 0.00959
+    },
+    {
+      "termino": "empezar",
+      "importancia": 0.00959
+    },
+    {
+      "termino": "laboral",
+      "importancia": 0.00951
+    },
+    {
+      "termino": "trump",
+      "importancia": 0.00949
+    },
+    {
+      "termino": "proceso",
+      "importancia": 0.00948
+    },
+    {
+      "termino": "afectar",
+      "importancia": 0.00945
+    },
+    {
+      "termino": "contrato",
+      "importancia": 0.00942
+    },
+    {
+      "termino": "caer",
+      "importancia": 0.00942
+    },
+    {
+      "termino": "invertir",
+      "importancia": 0.00939
+    },
+    {
+      "termino": "banca",
+      "importancia": 0.00936
+    },
+    {
+      "termino": "alemania",
+      "importancia": 0.00934
+    },
+    {
+      "termino": "añadir",
+      "importancia": 0.00933
+    },
+    {
+      "termino": "subir",
+      "importancia": 0.00933
+    },
+    {
+      "termino": "arancel",
+      "importancia": 0.00927
+    },
+    {
+      "termino": "consumo",
+      "importancia": 0.00924
+    },
+    {
+      "termino": "mínimo",
+      "importancia": 0.0092
+    },
+    {
+      "termino": "margen",
+      "importancia": 0.0092
+    },
+    {
+      "termino": "quedar",
+      "importancia": 0.00918
+    },
+    {
+      "termino": "registrar",
+      "importancia": 0.00917
+    },
+    {
+      "termino": "dejar",
+      "importancia": 0.00916
+    },
+    {
+      "termino": "digital",
+      "importancia": 0.00911
+    },
+    {
+      "termino": "afectado",
+      "importancia": 0.00908
+    },
+    {
+      "termino": "pasar",
+      "importancia": 0.00906
+    },
+    {
+      "termino": "europea",
+      "importancia": 0.00902
+    },
+    {
+      "termino": "producción",
+      "importancia": 0.00898
+    },
+    {
+      "termino": "septiembre",
+      "importancia": 0.00896
+    },
+    {
+      "termino": "filial",
+      "importancia": 0.00887
+    },
+    {
+      "termino": "empleado",
+      "importancia": 0.00883
+    },
+    {
+      "termino": "situar",
+      "importancia": 0.00881
+    },
+    {
+      "termino": "estrategia",
+      "importancia": 0.00881
+    },
+    {
+      "termino": "pequeño",
+      "importancia": 0.0088
+    },
+    {
+      "termino": "crear",
+      "importancia": 0.00879
+    },
+    {
+      "termino": "enero",
+      "importancia": 0.00878
+    },
+    {
+      "termino": "incertidumbre",
+      "importancia": 0.00876
+    },
+    {
+      "termino": "plataforma",
+      "importancia": 0.00876
+    },
+    {
+      "termino": "convertir",
+      "importancia": 0.00875
+    },
+    {
+      "termino": "monetario",
+      "importancia": 0.00864
+    },
+    {
+      "termino": "administración",
+      "importancia": 0.00863
+    },
+    {
+      "termino": "sumar",
+      "importancia": 0.00856
+    },
+    {
+      "termino": "ciudad",
+      "importancia": 0.00856
+    },
+    {
+      "termino": "guerra",
+      "importancia": 0.00855
+    },
+    {
+      "termino": "josé",
+      "importancia": 0.00852
+    }
+  ],
+  "politica": [
+    {
+      "termino": "gobierno",
+      "importancia": 0.03863
+    },
+    {
+      "termino": "partido",
+      "importancia": 0.03719
+    },
+    {
+      "termino": "psoe",
+      "importancia": 0.03675
+    },
+    {
+      "termino": "sánchez",
+      "importancia": 0.03557
+    },
+    {
+      "termino": "socialista",
+      "importancia": 0.02745
+    },
+    {
+      "termino": "ciudadanos",
+      "importancia": 0.0274
+    },
+    {
+      "termino": "líder",
+      "importancia": 0.02719
+    },
+    {
+      "termino": "elección",
+      "importancia": 0.02702
+    },
+    {
+      "termino": "pedro",
+      "importancia": 0.02427
+    },
+    {
+      "termino": "investidura",
+      "importancia": 0.0239
+    },
+    {
+      "termino": "vox",
+      "importancia": 0.02259
+    },
+    {
+      "termino": "político",
+      "importancia": 0.02248
+    },
+    {
+      "termino": "voto",
+      "importancia": 0.02205
+    },
+    {
+      "termino": "iglesias",
+      "importancia": 0.02204
+    },
+    {
+      "termino": "coalición",
+      "importancia": 0.02173
+    },
+    {
+      "termino": "presidente",
+      "importancia": 0.02162
+    },
+    {
+      "termino": "general",
+      "importancia": 0.02119
+    },
+    {
+      "termino": "pablo",
+      "importancia": 0.02059
+    },
+    {
+      "termino": "españa",
+      "importancia": 0.02046
+    },
+    {
+      "termino": "electoral",
+      "importancia": 0.02044
+    },
+    {
+      "termino": "unidas",
+      "importancia": 0.0198
+    },
+    {
+      "termino": "diputado",
+      "importancia": 0.01951
+    },
+    {
+      "termino": "rivera",
+      "importancia": 0.01923
+    },
+    {
+      "termino": "función",
+      "importancia": 0.01826
+    },
+    {
+      "termino": "cataluña",
+      "importancia": 0.01812
+    },
+    {
+      "termino": "formación",
+      "importancia": 0.01809
+    },
+    {
+      "termino": "año",
+      "importancia": 0.01806
+    },
+    {
+      "termino": "congreso",
+      "importancia": 0.01766
+    },
+    {
+      "termino": "izquierda",
+      "importancia": 0.0176
+    },
+    {
+      "termino": "pedir",
+      "importancia": 0.01738
+    },
+    {
+      "termino": "política",
+      "importancia": 0.01722
+    },
+    {
+      "termino": "derecha",
+      "importancia": 0.01709
+    },
+    {
+      "termino": "escaño",
+      "importancia": 0.01687
+    },
+    {
+      "termino": "caso",
+      "importancia": 0.01682
+    },
+    {
+      "termino": "portavoz",
+      "importancia": 0.01649
+    },
+    {
+      "termino": "casado",
+      "importancia": 0.01608
+    },
+    {
+      "termino": "ejecutivo",
+      "importancia": 0.01595
+    },
+    {
+      "termino": "madrid",
+      "importancia": 0.01579
+    },
+    {
+      "termino": "español",
+      "importancia": 0.01578
+    },
+    {
+      "termino": "país",
+      "importancia": 0.01562
+    },
+    {
+      "termino": "fuente",
+      "importancia": 0.01561
+    },
+    {
+      "termino": "mes",
+      "importancia": 0.01554
+    },
+    {
+      "termino": "negociación",
+      "importancia": 0.01538
+    },
+    {
+      "termino": "catalán",
+      "importancia": 0.01525
+    },
+    {
+      "termino": "dirigente",
+      "importancia": 0.01514
+    },
+    {
+      "termino": "tribunal",
+      "importancia": 0.01508
+    },
+    {
+      "termino": "sentencia",
+      "importancia": 0.015
+    },
+    {
+      "termino": "lunes",
+      "importancia": 0.01475
+    },
+    {
+      "termino": "semana",
+      "importancia": 0.01449
+    },
+    {
+      "termino": "independentista",
+      "importancia": 0.01449
+    },
+    {
+      "termino": "hora",
+      "importancia": 0.01448
+    },
+    {
+      "termino": "persona",
+      "importancia": 0.01445
+    },
+    {
+      "termino": "secretario",
+      "importancia": 0.01417
+    },
+    {
+      "termino": "vídeo",
+      "importancia": 0.01411
+    },
+    {
+      "termino": "policía",
+      "importancia": 0.01405
+    },
+    {
+      "termino": "volver",
+      "importancia": 0.0139
+    },
+    {
+      "termino": "mayoría",
+      "importancia": 0.01386
+    },
+    {
+      "termino": "martes",
+      "importancia": 0.01386
+    },
+    {
+      "termino": "apoyo",
+      "importancia": 0.01369
+    },
+    {
+      "termino": "dejar",
+      "importancia": 0.01366
+    },
+    {
+      "termino": "votar",
+      "importancia": 0.01364
+    },
+    {
+      "termino": "campaña",
+      "importancia": 0.01354
+    },
+    {
+      "termino": "querer",
+      "importancia": 0.01342
+    },
+    {
+      "termino": "llegar",
+      "importancia": 0.01334
+    },
+    {
+      "termino": "momento",
+      "importancia": 0.01334
+    },
+    {
+      "termino": "procés",
+      "importancia": 0.01325
+    },
+    {
+      "termino": "asegurar",
+      "importancia": 0.01312
+    },
+    {
+      "termino": "parlamentario",
+      "importancia": 0.013
+    },
+    {
+      "termino": "candidato",
+      "importancia": 0.01279
+    },
+    {
+      "termino": "situación",
+      "importancia": 0.01279
+    },
+    {
+      "termino": "civil",
+      "importancia": 0.01277
+    },
+    {
+      "termino": "nacional",
+      "importancia": 0.01276
+    },
+    {
+      "termino": "franco",
+      "importancia": 0.01261
+    },
+    {
+      "termino": "supremo",
+      "importancia": 0.01252
+    },
+    {
+      "termino": "delito",
+      "importancia": 0.01227
+    },
+    {
+      "termino": "público",
+      "importancia": 0.01218
+    },
+    {
+      "termino": "evitar",
+      "importancia": 0.01209
+    },
+    {
+      "termino": "mantener",
+      "importancia": 0.01205
+    },
+    {
+      "termino": "albert",
+      "importancia": 0.01199
+    },
+    {
+      "termino": "abril",
+      "importancia": 0.01198
+    },
+    {
+      "termino": "quedar",
+      "importancia": 0.01194
+    },
+    {
+      "termino": "dirección",
+      "importancia": 0.01189
+    },
+    {
+      "termino": "ley",
+      "importancia": 0.01188
+    },
+    {
+      "termino": "gobernar",
+      "importancia": 0.01186
+    },
+    {
+      "termino": "consejo",
+      "importancia": 0.01181
+    },
+    {
+      "termino": "pacto",
+      "importancia": 0.0117
+    },
+    {
+      "termino": "noviembre",
+      "importancia": 0.01166
+    },
+    {
+      "termino": "abstención",
+      "importancia": 0.01158
+    },
+    {
+      "termino": "grupo",
+      "importancia": 0.0115
+    },
+    {
+      "termino": "autonómico",
+      "importancia": 0.01148
+    },
+    {
+      "termino": "derecho",
+      "importancia": 0.01144
+    },
+    {
+      "termino": "decidir",
+      "importancia": 0.01127
+    },
+    {
+      "termino": "único",
+      "importancia": 0.01125
+    },
+    {
+      "termino": "debate",
+      "importancia": 0.01123
+    },
+    {
+      "termino": "reunión",
+      "importancia": 0.01119
+    },
+    {
+      "termino": "seguir",
+      "importancia": 0.01118
+    },
+    {
+      "termino": "judicial",
+      "importancia": 0.01117
+    },
+    {
+      "termino": "declaración",
+      "importancia": 0.01116
+    },
+    {
+      "termino": "julio",
+      "importancia": 0.01112
+    },
+    {
+      "termino": "frente",
+      "importancia": 0.01108
+    },
+    {
+      "termino": "pasar",
+      "importancia": 0.01106
+    },
+    {
+      "termino": "insistir",
+      "importancia": 0.01098
+    },
+    {
+      "termino": "explicar",
+      "importancia": 0.01098
+    },
+    {
+      "termino": "resto",
+      "importancia": 0.01086
+    },
+    {
+      "termino": "ministerio",
+      "importancia": 0.01084
+    },
+    {
+      "termino": "guardia",
+      "importancia": 0.01081
+    },
+    {
+      "termino": "centro",
+      "importancia": 0.01078
+    },
+    {
+      "termino": "salir",
+      "importancia": 0.01076
+    },
+    {
+      "termino": "mañana",
+      "importancia": 0.0107
+    },
+    {
+      "termino": "comunidad",
+      "importancia": 0.01067
+    },
+    {
+      "termino": "decisión",
+      "importancia": 0.01064
+    },
+    {
+      "termino": "cargo",
+      "importancia": 0.01064
+    },
+    {
+      "termino": "josé",
+      "importancia": 0.01063
+    },
+    {
+      "termino": "acabar",
+      "importancia": 0.01057
+    },
+    {
+      "termino": "acto",
+      "importancia": 0.01055
+    },
+    {
+      "termino": "fuerza",
+      "importancia": 0.01054
+    },
+    {
+      "termino": "interior",
+      "importancia": 0.01044
+    },
+    {
+      "termino": "lugar",
+      "importancia": 0.01042
+    },
+    {
+      "termino": "formar",
+      "importancia": 0.01039
+    },
+    {
+      "termino": "medida",
+      "importancia": 0.01039
+    },
+    {
+      "termino": "popular",
+      "importancia": 0.01037
+    },
+    {
+      "termino": "juez",
+      "importancia": 0.01033
+    },
+    {
+      "termino": "andalucía",
+      "importancia": 0.01028
+    },
+    {
+      "termino": "votante",
+      "importancia": 0.01023
+    },
+    {
+      "termino": "miembro",
+      "importancia": 0.01022
+    },
+    {
+      "termino": "ministro",
+      "importancia": 0.01021
+    },
+    {
+      "termino": "parlamento",
+      "importancia": 0.01014
+    },
+    {
+      "termino": "esperar",
+      "importancia": 0.0101
+    },
+    {
+      "termino": "seguridad",
+      "importancia": 0.01005
+    },
+    {
+      "termino": "presentar",
+      "importancia": 0.01005
+    },
+    {
+      "termino": "entrar",
+      "importancia": 0.01
+    },
+    {
+      "termino": "hablar",
+      "importancia": 0.00998
+    },
+    {
+      "termino": "social",
+      "importancia": 0.00997
+    },
+    {
+      "termino": "generalitat",
+      "importancia": 0.00985
+    },
+    {
+      "termino": "propuesta",
+      "importancia": 0.00984
+    },
+    {
+      "termino": "posición",
+      "importancia": 0.00984
+    },
+    {
+      "termino": "jueves",
+      "importancia": 0.00982
+    },
+    {
+      "termino": "alto",
+      "importancia": 0.0098
+    },
+    {
+      "termino": "rechazar",
+      "importancia": 0.00977
+    },
+    {
+      "termino": "trasladar",
+      "importancia": 0.00975
+    },
+    {
+      "termino": "juan",
+      "importancia": 0.0097
+    },
+    {
+      "termino": "prisión",
+      "importancia": 0.00957
+    },
+    {
+      "termino": "miércoles",
+      "importancia": 0.00946
+    },
+    {
+      "termino": "recibir",
+      "importancia": 0.00945
+    },
+    {
+      "termino": "octubre",
+      "importancia": 0.00942
+    },
+    {
+      "termino": "calvo",
+      "importancia": 0.00941
+    },
+    {
+      "termino": "euros",
+      "importancia": 0.00941
+    },
+    {
+      "termino": "viernes",
+      "importancia": 0.00937
+    },
+    {
+      "termino": "mensaje",
+      "importancia": 0.00937
+    },
+    {
+      "termino": "legislatura",
+      "importancia": 0.00935
+    },
+    {
+      "termino": "junta",
+      "importancia": 0.00934
+    },
+    {
+      "termino": "sábado",
+      "importancia": 0.00931
+    },
+    {
+      "termino": "apoyar",
+      "importancia": 0.00921
+    },
+    {
+      "termino": "defender",
+      "importancia": 0.00921
+    },
+    {
+      "termino": "problema",
+      "importancia": 0.00921
+    },
+    {
+      "termino": "buscar",
+      "importancia": 0.00918
+    },
+    {
+      "termino": "septiembre",
+      "importancia": 0.00912
+    },
+    {
+      "termino": "encontrar",
+      "importancia": 0.00911
+    },
+    {
+      "termino": "agente",
+      "importancia": 0.00901
+    },
+    {
+      "termino": "abascal",
+      "importancia": 0.00901
+    },
+    {
+      "termino": "considerar",
+      "importancia": 0.00899
+    },
+    {
+      "termino": "rey",
+      "importancia": 0.00896
+    },
+    {
+      "termino": "creer",
+      "importancia": 0.00894
+    },
+    {
+      "termino": "europeo",
+      "importancia": 0.00892
+    },
+    {
+      "termino": "vicepresidenta",
+      "importancia": 0.00892
+    },
+    {
+      "termino": "forma",
+      "importancia": 0.00892
+    },
+    {
+      "termino": "magistrado",
+      "importancia": 0.00888
+    },
+    {
+      "termino": "fiscalía",
+      "importancia": 0.00885
+    },
+    {
+      "termino": "organización",
+      "importancia": 0.00882
+    },
+    {
+      "termino": "falta",
+      "importancia": 0.00882
+    },
+    {
+      "termino": "recordar",
+      "importancia": 0.00881
+    },
+    {
+      "termino": "señalar",
+      "importancia": 0.00879
+    },
+    {
+      "termino": "lista",
+      "importancia": 0.00876
+    },
+    {
+      "termino": "reunir",
+      "importancia": 0.00874
+    },
+    {
+      "termino": "resultado",
+      "importancia": 0.00874
+    },
+    {
+      "termino": "convocar",
+      "importancia": 0.00865
+    },
+    {
+      "termino": "pleno",
+      "importancia": 0.00864
+    },
+    {
+      "termino": "posibilidad",
+      "importancia": 0.00863
+    },
+    {
+      "termino": "ciudadano",
+      "importancia": 0.00862
+    },
+    {
+      "termino": "encuesta",
+      "importancia": 0.00861
+    },
+    {
+      "termino": "número",
+      "importancia": 0.00858
+    },
+    {
+      "termino": "progresista",
+      "importancia": 0.00855
+    },
+    {
+      "termino": "lograr",
+      "importancia": 0.00848
+    },
+    {
+      "termino": "tomar",
+      "importancia": 0.00846
+    },
+    {
+      "termino": "oposición",
+      "importancia": 0.00842
+    },
+    {
+      "termino": "principal",
+      "importancia": 0.00842
+    },
+    {
+      "termino": "ofrecer",
+      "importancia": 0.00841
+    },
+    {
+      "termino": "junio",
+      "importancia": 0.00841
+    },
+    {
+      "termino": "discurso",
+      "importancia": 0.00841
+    },
+    {
+      "termino": "paso",
+      "importancia": 0.00839
+    },
+    {
+      "termino": "cosa",
+      "importancia": 0.00837
+    },
+    {
+      "termino": "afirmar",
+      "importancia": 0.00835
+    },
+    {
+      "termino": "cambio",
+      "importancia": 0.00834
+    },
+    {
+      "termino": "abrir",
+      "importancia": 0.00832
+    },
+    {
+      "termino": "trabajar",
+      "importancia": 0.00832
+    },
+    {
+      "termino": "reclamar",
+      "importancia": 0.00831
+    },
+    {
+      "termino": "tiempo",
+      "importancia": 0.00829
+    },
+    {
+      "termino": "bloqueo",
+      "importancia": 0.00829
+    },
+    {
+      "termino": "permitir",
+      "importancia": 0.00828
+    },
+    {
+      "termino": "repetición",
+      "importancia": 0.00827
+    }
+  ],
+  "sociedad": [
+    {
+      "termino": "año",
+      "importancia": 0.03001
+    },
+    {
+      "termino": "mujer",
+      "importancia": 0.02912
+    },
+    {
+      "termino": "caso",
+      "importancia": 0.0246
+    },
+    {
+      "termino": "víctima",
+      "importancia": 0.0218
+    },
+    {
+      "termino": "país",
+      "importancia": 0.01989
+    },
+    {
+      "termino": "salud",
+      "importancia": 0.01904
+    },
+    {
+      "termino": "violencia",
+      "importancia": 0.01863
+    },
+    {
+      "termino": "sexual",
+      "importancia": 0.01851
+    },
+    {
+      "termino": "persona",
+      "importancia": 0.01811
+    },
+    {
+      "termino": "españa",
+      "importancia": 0.01773
+    },
+    {
+      "termino": "explicar",
+      "importancia": 0.01599
+    },
+    {
+      "termino": "comunidad",
+      "importancia": 0.01569
+    },
+    {
+      "termino": "hombre",
+      "importancia": 0.01548
+    },
+    {
+      "termino": "problema",
+      "importancia": 0.01537
+    },
+    {
+      "termino": "menor",
+      "importancia": 0.01525
+    },
+    {
+      "termino": "gobierno",
+      "importancia": 0.01518
+    },
+    {
+      "termino": "joven",
+      "importancia": 0.01504
+    },
+    {
+      "termino": "vida",
+      "importancia": 0.01498
+    },
+    {
+      "termino": "investigación",
+      "importancia": 0.01482
+    },
+    {
+      "termino": "familia",
+      "importancia": 0.01467
+    },
+    {
+      "termino": "mes",
+      "importancia": 0.01462
+    },
+    {
+      "termino": "público",
+      "importancia": 0.01461
+    },
+    {
+      "termino": "centro",
+      "importancia": 0.01442
+    },
+    {
+      "termino": "niño",
+      "importancia": 0.01436
+    },
+    {
+      "termino": "educación",
+      "importancia": 0.01412
+    },
+    {
+      "termino": "universidad",
+      "importancia": 0.01398
+    },
+    {
+      "termino": "sufrir",
+      "importancia": 0.01375
+    },
+    {
+      "termino": "grupo",
+      "importancia": 0.01349
+    },
+    {
+      "termino": "denunciar",
+      "importancia": 0.01341
+    },
+    {
+      "termino": "padre",
+      "importancia": 0.0134
+    },
+    {
+      "termino": "sistema",
+      "importancia": 0.01337
+    },
+    {
+      "termino": "madre",
+      "importancia": 0.01324
+    },
+    {
+      "termino": "dato",
+      "importancia": 0.01321
+    },
+    {
+      "termino": "semana",
+      "importancia": 0.01316
+    },
+    {
+      "termino": "médico",
+      "importancia": 0.013
+    },
+    {
+      "termino": "producto",
+      "importancia": 0.01299
+    },
+    {
+      "termino": "millón",
+      "importancia": 0.01295
+    },
+    {
+      "termino": "vivir",
+      "importancia": 0.0129
+    },
+    {
+      "termino": "pedir",
+      "importancia": 0.01279
+    },
+    {
+      "termino": "empresa",
+      "importancia": 0.01271
+    },
+    {
+      "termino": "llegar",
+      "importancia": 0.01268
+    },
+    {
+      "termino": "pasar",
+      "importancia": 0.01267
+    },
+    {
+      "termino": "paciente",
+      "importancia": 0.01261
+    },
+    {
+      "termino": "muerte",
+      "importancia": 0.01251
+    },
+    {
+      "termino": "hora",
+      "importancia": 0.01245
+    },
+    {
+      "termino": "alumno",
+      "importancia": 0.01238
+    },
+    {
+      "termino": "hijo",
+      "importancia": 0.01236
+    },
+    {
+      "termino": "tiempo",
+      "importancia": 0.01234
+    },
+    {
+      "termino": "social",
+      "importancia": 0.01234
+    },
+    {
+      "termino": "seguir",
+      "importancia": 0.01229
+    },
+    {
+      "termino": "informe",
+      "importancia": 0.01224
+    },
+    {
+      "termino": "ley",
+      "importancia": 0.01215
+    },
+    {
+      "termino": "medida",
+      "importancia": 0.0121
+    },
+    {
+      "termino": "cambio",
+      "importancia": 0.01207
+    },
+    {
+      "termino": "hospital",
+      "importancia": 0.01207
+    },
+    {
+      "termino": "denuncia",
+      "importancia": 0.01204
+    },
+    {
+      "termino": "red",
+      "importancia": 0.01201
+    },
+    {
+      "termino": "sociedad",
+      "importancia": 0.01197
+    },
+    {
+      "termino": "asegurar",
+      "importancia": 0.01197
+    },
+    {
+      "termino": "ministerio",
+      "importancia": 0.01196
+    },
+    {
+      "termino": "forma",
+      "importancia": 0.01193
+    },
+    {
+      "termino": "recibir",
+      "importancia": 0.01191
+    },
+    {
+      "termino": "situación",
+      "importancia": 0.01188
+    },
+    {
+      "termino": "encontrar",
+      "importancia": 0.01181
+    },
+    {
+      "termino": "producir",
+      "importancia": 0.0118
+    },
+    {
+      "termino": "asociación",
+      "importancia": 0.01169
+    },
+    {
+      "termino": "mundo",
+      "importancia": 0.01166
+    },
+    {
+      "termino": "género",
+      "importancia": 0.0116
+    },
+    {
+      "termino": "organización",
+      "importancia": 0.01157
+    },
+    {
+      "termino": "ciudad",
+      "importancia": 0.01153
+    },
+    {
+      "termino": "policía",
+      "importancia": 0.01152
+    },
+    {
+      "termino": "trabajo",
+      "importancia": 0.01146
+    },
+    {
+      "termino": "estudio",
+      "importancia": 0.01138
+    },
+    {
+      "termino": "brote",
+      "importancia": 0.01137
+    },
+    {
+      "termino": "número",
+      "importancia": 0.01127
+    },
+    {
+      "termino": "presentar",
+      "importancia": 0.01124
+    },
+    {
+      "termino": "euros",
+      "importancia": 0.01115
+    },
+    {
+      "termino": "quedar",
+      "importancia": 0.01108
+    },
+    {
+      "termino": "edad",
+      "importancia": 0.01102
+    },
+    {
+      "termino": "población",
+      "importancia": 0.01094
+    },
+    {
+      "termino": "fuente",
+      "importancia": 0.01093
+    },
+    {
+      "termino": "dejar",
+      "importancia": 0.0109
+    },
+    {
+      "termino": "justicia",
+      "importancia": 0.01089
+    },
+    {
+      "termino": "andalucía",
+      "importancia": 0.01081
+    },
+    {
+      "termino": "confirmar",
+      "importancia": 0.01065
+    },
+    {
+      "termino": "derecho",
+      "importancia": 0.01065
+    },
+    {
+      "termino": "deber",
+      "importancia": 0.01062
+    },
+    {
+      "termino": "informar",
+      "importancia": 0.01055
+    },
+    {
+      "termino": "casa",
+      "importancia": 0.01055
+    },
+    {
+      "termino": "vídeo",
+      "importancia": 0.01051
+    },
+    {
+      "termino": "abuso",
+      "importancia": 0.01048
+    },
+    {
+      "termino": "enfermedad",
+      "importancia": 0.01048
+    },
+    {
+      "termino": "señalar",
+      "importancia": 0.01037
+    },
+    {
+      "termino": "lugar",
+      "importancia": 0.01037
+    },
+    {
+      "termino": "trabajar",
+      "importancia": 0.01034
+    },
+    {
+      "termino": "profesor",
+      "importancia": 0.01026
+    },
+    {
+      "termino": "querer",
+      "importancia": 0.01026
+    },
+    {
+      "termino": "riesgo",
+      "importancia": 0.01012
+    },
+    {
+      "termino": "madrid",
+      "importancia": 0.0101
+    },
+    {
+      "termino": "momento",
+      "importancia": 0.01006
+    },
+    {
+      "termino": "zona",
+      "importancia": 0.01005
+    },
+    {
+      "termino": "delito",
+      "importancia": 0.01003
+    },
+    {
+      "termino": "estudiante",
+      "importancia": 0.01002
+    },
+    {
+      "termino": "añadir",
+      "importancia": 0.01001
+    },
+    {
+      "termino": "tomar",
+      "importancia": 0.00999
+    },
+    {
+      "termino": "afirmar",
+      "importancia": 0.00997
+    },
+    {
+      "termino": "cambiar",
+      "importancia": 0.00997
+    },
+    {
+      "termino": "creer",
+      "importancia": 0.00995
+    },
+    {
+      "termino": "mantener",
+      "importancia": 0.00987
+    },
+    {
+      "termino": "diario",
+      "importancia": 0.00984
+    },
+    {
+      "termino": "responsable",
+      "importancia": 0.00979
+    },
+    {
+      "termino": "pareja",
+      "importancia": 0.00975
+    },
+    {
+      "termino": "programa",
+      "importancia": 0.00973
+    },
+    {
+      "termino": "alto",
+      "importancia": 0.00971
+    },
+    {
+      "termino": "acabar",
+      "importancia": 0.00971
+    },
+    {
+      "termino": "decidir",
+      "importancia": 0.0097
+    },
+    {
+      "termino": "morir",
+      "importancia": 0.00968
+    },
+    {
+      "termino": "climático",
+      "importancia": 0.00967
+    },
+    {
+      "termino": "agosto",
+      "importancia": 0.00964
+    },
+    {
+      "termino": "educativo",
+      "importancia": 0.00961
+    },
+    {
+      "termino": "mostrar",
+      "importancia": 0.00961
+    },
+    {
+      "termino": "nacional",
+      "importancia": 0.00956
+    },
+    {
+      "termino": "tribunal",
+      "importancia": 0.00953
+    },
+    {
+      "termino": "volver",
+      "importancia": 0.00953
+    },
+    {
+      "termino": "reducir",
+      "importancia": 0.00952
+    },
+    {
+      "termino": "sanitario",
+      "importancia": 0.00948
+    },
+    {
+      "termino": "local",
+      "importancia": 0.00945
+    },
+    {
+      "termino": "viernes",
+      "importancia": 0.00944
+    },
+    {
+      "termino": "carne",
+      "importancia": 0.00937
+    },
+    {
+      "termino": "josé",
+      "importancia": 0.00926
+    },
+    {
+      "termino": "atención",
+      "importancia": 0.00924
+    },
+    {
+      "termino": "tipo",
+      "importancia": 0.00918
+    },
+    {
+      "termino": "empezar",
+      "importancia": 0.00916
+    },
+    {
+      "termino": "proyecto",
+      "importancia": 0.00916
+    },
+    {
+      "termino": "experto",
+      "importancia": 0.00913
+    },
+    {
+      "termino": "efecto",
+      "importancia": 0.00904
+    },
+    {
+      "termino": "portavoz",
+      "importancia": 0.00903
+    },
+    {
+      "termino": "fiscalía",
+      "importancia": 0.00898
+    },
+    {
+      "termino": "decisión",
+      "importancia": 0.00896
+    },
+    {
+      "termino": "resto",
+      "importancia": 0.00895
+    },
+    {
+      "termino": "violación",
+      "importancia": 0.00894
+    },
+    {
+      "termino": "relación",
+      "importancia": 0.00891
+    },
+    {
+      "termino": "civil",
+      "importancia": 0.00891
+    },
+    {
+      "termino": "declarar",
+      "importancia": 0.00886
+    },
+    {
+      "termino": "agresión",
+      "importancia": 0.00884
+    },
+    {
+      "termino": "tratar",
+      "importancia": 0.00881
+    },
+    {
+      "termino": "acusado",
+      "importancia": 0.00876
+    },
+    {
+      "termino": "salir",
+      "importancia": 0.00875
+    },
+    {
+      "termino": "agresor",
+      "importancia": 0.00873
+    },
+    {
+      "termino": "presidente",
+      "importancia": 0.00872
+    },
+    {
+      "termino": "sanidad",
+      "importancia": 0.00871
+    },
+    {
+      "termino": "evitar",
+      "importancia": 0.00863
+    },
+    {
+      "termino": "tratamiento",
+      "importancia": 0.00863
+    },
+    {
+      "termino": "instituto",
+      "importancia": 0.00862
+    },
+    {
+      "termino": "punto",
+      "importancia": 0.00862
+    },
+    {
+      "termino": "junta",
+      "importancia": 0.00862
+    },
+    {
+      "termino": "grave",
+      "importancia": 0.00856
+    },
+    {
+      "termino": "provocar",
+      "importancia": 0.00855
+    },
+    {
+      "termino": "necesario",
+      "importancia": 0.00855
+    },
+    {
+      "termino": "principal",
+      "importancia": 0.00852
+    },
+    {
+      "termino": "información",
+      "importancia": 0.00851
+    },
+    {
+      "termino": "oficial",
+      "importancia": 0.0085
+    },
+    {
+      "termino": "recordar",
+      "importancia": 0.0085
+    },
+    {
+      "termino": "proceso",
+      "importancia": 0.00849
+    },
+    {
+      "termino": "cumplir",
+      "importancia": 0.00848
+    },
+    {
+      "termino": "permitir",
+      "importancia": 0.00848
+    },
+    {
+      "termino": "alimento",
+      "importancia": 0.00845
+    },
+    {
+      "termino": "director",
+      "importancia": 0.00837
+    },
+    {
+      "termino": "comunicado",
+      "importancia": 0.00836
+    },
+    {
+      "termino": "sevilla",
+      "importancia": 0.00836
+    },
+    {
+      "termino": "pequeño",
+      "importancia": 0.00836
+    },
+    {
+      "termino": "nivel",
+      "importancia": 0.00834
+    },
+    {
+      "termino": "autoridad",
+      "importancia": 0.00831
+    },
+    {
+      "termino": "curso",
+      "importancia": 0.00831
+    },
+    {
+      "termino": "ejemplo",
+      "importancia": 0.0083
+    },
+    {
+      "termino": "importante",
+      "importancia": 0.0083
+    },
+    {
+      "termino": "colegio",
+      "importancia": 0.00824
+    },
+    {
+      "termino": "alerta",
+      "importancia": 0.00824
+    },
+    {
+      "termino": "entrar",
+      "importancia": 0.00821
+    },
+    {
+      "termino": "afectado",
+      "importancia": 0.00821
+    },
+    {
+      "termino": "andaluz",
+      "importancia": 0.0082
+    },
+    {
+      "termino": "actuar",
+      "importancia": 0.0082
+    },
+    {
+      "termino": "asesinar",
+      "importancia": 0.00811
+    },
+    {
+      "termino": "administración",
+      "importancia": 0.0081
+    },
+    {
+      "termino": "superior",
+      "importancia": 0.00809
+    },
+    {
+      "termino": "resultado",
+      "importancia": 0.00808
+    },
+    {
+      "termino": "mayoría",
+      "importancia": 0.00808
+    },
+    {
+      "termino": "aumentar",
+      "importancia": 0.00807
+    },
+    {
+      "termino": "escuela",
+      "importancia": 0.00806
+    },
+    {
+      "termino": "ocurrir",
+      "importancia": 0.00805
+    },
+    {
+      "termino": "convertir",
+      "importancia": 0.00804
+    },
+    {
+      "termino": "juez",
+      "importancia": 0.00804
+    },
+    {
+      "termino": "contar",
+      "importancia": 0.00803
+    },
+    {
+      "termino": "suponer",
+      "importancia": 0.00802
+    },
+    {
+      "termino": "gente",
+      "importancia": 0.00801
+    },
+    {
+      "termino": "solicitar",
+      "importancia": 0.00801
+    },
+    {
+      "termino": "esperar",
+      "importancia": 0.00798
+    },
+    {
+      "termino": "advertir",
+      "importancia": 0.00798
+    },
+    {
+      "termino": "machista",
+      "importancia": 0.00796
+    },
+    {
+      "termino": "recurso",
+      "importancia": 0.00794
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explorador de noticias · Relaciones semánticas</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='7' fill='%234338ca'/></svg>">
+  <link rel="stylesheet" href="css/estilos.css">
+  <!-- Bibliotecas incluidas en el proyecto (funcionan sin internet) -->
+  <script src="lib/plotly.min.js"></script>
+  <script src="lib/cytoscape.min.js"></script>
+</head>
+<body>
+<header class="cabecera">
+  <div class="marca">
+    <h1>Explorador de noticias</h1>
+    <p>Relaciones semánticas y agrupación de 1,200 noticias de El País (MLSUM)</p>
+  </div>
+  <div id="estado-api" class="estado">Conectando…</div>
+</header>
+
+<nav class="pestanas" role="tablist">
+  <button role="tab" data-seccion="busqueda" class="activa">Búsqueda de similares</button>
+  <button role="tab" data-seccion="agrupamiento">Agrupamientos</button>
+  <button role="tab" data-seccion="grafo">Grafo de relaciones</button>
+  <button role="tab" data-seccion="vocabulario">Términos y palabras</button>
+</nav>
+
+<main>
+  <!-- ============================================================ 7.1 -->
+  <section id="busqueda" class="seccion activa">
+    <div class="panel entrada">
+      <label for="busqueda-texto">Escribe el título o el contenido de una noticia</label>
+      <textarea id="busqueda-texto" rows="4">El gobierno anuncia una nueva inversión en infraestructura educativa</textarea>
+      <div class="controles">
+        <label>Noticias a recuperar (N)
+          <input id="busqueda-n" type="number" value="5" min="1" max="50">
+        </label>
+        <label>Métrica
+          <select id="busqueda-metrica">
+            <option value="coseno">Coseno</option>
+            <option value="producto_punto">Producto punto</option>
+            <option value="euclidiana">Distancia euclidiana</option>
+            <option value="manhattan">Distancia Manhattan</option>
+          </select>
+        </label>
+        <button id="busqueda-boton" class="primario">Buscar noticias similares</button>
+      </div>
+      <p class="ayuda" id="busqueda-ayuda-metrica"></p>
+    </div>
+    <div class="dos-columnas">
+      <div>
+        <h2>A. Similitud basada en títulos</h2>
+        <p class="ayuda">Compara el texto con los títulos de las noticias.</p>
+        <div id="resultados-titulos" class="resultados"></div>
+      </div>
+      <div>
+        <h2>B. Similitud basada en contenidos</h2>
+        <p class="ayuda">Compara el texto con el contenido completo de las noticias.</p>
+        <div id="resultados-contenidos" class="resultados"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 7.2 -->
+  <section id="agrupamiento" class="seccion">
+    <div class="panel entrada">
+      <div class="controles">
+        <label>Algoritmo
+          <select id="agrup-algoritmo">
+            <option value="kmeans">K-means</option>
+            <option value="jerarquico">Jerárquico aglomerativo (Ward)</option>
+          </select>
+        </label>
+        <label class="crece">Seleccionar una noticia del conjunto
+          <input id="agrup-buscar" list="agrup-titulos" placeholder="Escribe parte del título…">
+          <datalist id="agrup-titulos"></datalist>
+        </label>
+        <label>Vecinas a mostrar
+          <input id="agrup-vecinos" type="number" value="5" min="1" max="30">
+        </label>
+      </div>
+      <details>
+        <summary>…o introducir una noticia nueva</summary>
+        <textarea id="agrup-texto" rows="3" placeholder="Pega el título o el contenido de una noticia"></textarea>
+        <button id="agrup-ubicar" class="primario">Ubicar en el mapa</button>
+      </details>
+      <div id="agrup-metricas" class="metricas"></div>
+    </div>
+    <div class="dos-columnas graficas">
+      <div class="panel">
+        <h2 id="agrup-titulo-1">Gráfica 1. Agrupamiento automático</h2>
+        <div id="grafica-grupos" class="grafica"></div>
+      </div>
+      <div class="panel">
+        <h2>Gráfica 2. Categorías originales</h2>
+        <div id="grafica-categorias" class="grafica"></div>
+      </div>
+    </div>
+    <p class="ayuda">Las dos gráficas usan las mismas coordenadas (PCA a 2 dimensiones); solo cambia el color.
+      Haz clic en un punto para ver la noticia. ★ = noticia consultada; ◯ = sus vecinas más cercanas.</p>
+    <div class="dos-columnas">
+      <div id="agrup-detalle" class="panel detalle"><p class="ayuda">Selecciona una noticia en una gráfica.</p></div>
+      <div id="agrup-grupos" class="panel"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 7.3 -->
+  <section id="grafo" class="seccion">
+    <div class="panel entrada">
+      <div class="controles">
+        <label class="crece">Noticia inicial: selecciona una del conjunto…
+          <input id="grafo-buscar" list="grafo-titulos" placeholder="Escribe parte del título…">
+          <datalist id="grafo-titulos"></datalist>
+        </label>
+        <label>N por expansión
+          <input id="grafo-n" type="number" value="5" min="1" max="15">
+        </label>
+        <label>Comparar por
+          <select id="grafo-campo">
+            <option value="contenidos">Contenidos</option>
+            <option value="titulos">Títulos</option>
+          </select>
+        </label>
+        <label>Umbral de similitud: <strong id="grafo-umbral-valor">0.60</strong>
+          <input id="grafo-umbral" type="range" min="0.05" max="0.95" step="0.01" value="0.60">
+          <span id="grafo-umbral-ayuda" class="ayuda" style="margin:0"></span>
+        </label>
+      </div>
+      <details>
+        <summary>…o introducir una noticia nueva como nodo inicial</summary>
+        <textarea id="grafo-texto" rows="3" placeholder="Pega el título o el contenido de una noticia"></textarea>
+        <button id="grafo-iniciar-texto" class="primario">Iniciar grafo con este texto</button>
+      </details>
+      <div class="controles secundarios">
+        <label class="casilla"><input id="grafo-expandir-clic" type="checkbox" checked> Expandir al seleccionar un nodo</label>
+        <label class="casilla"><input id="grafo-conectar-origen" type="checkbox" checked>
+          Conectar siempre con la noticia que las trajo (línea punteada si no supera el umbral)</label>
+        <label class="casilla"><input id="grafo-pesos" type="checkbox" checked> Mostrar pesos</label>
+        <span class="crece"></span>
+        <button id="grafo-reordenar">Reordenar</button>
+        <button id="grafo-imagen">Descargar imagen</button>
+        <button id="grafo-limpiar">Limpiar</button>
+      </div>
+    </div>
+    <div class="grafo-contenedor">
+      <div id="grafo-lienzo" class="panel"></div>
+      <aside id="grafo-detalle" class="panel detalle">
+        <p class="ayuda">Elige una noticia inicial. Luego haz clic en cualquier nodo para ver su información y
+          agregar sus noticias más similares.</p>
+      </aside>
+    </div>
+    <div id="grafo-leyenda" class="leyenda"></div>
+  </section>
+
+  <!-- ============================================================ 6.1, 6.2, 6.5, 6.6 -->
+  <section id="vocabulario" class="seccion">
+    <div class="dos-columnas">
+      <div class="panel">
+        <h2>Términos representativos por categoría</h2>
+        <div class="controles">
+          <label>Categoría <select id="voc-categoria"></select></label>
+          <label>Términos <input id="voc-n" type="number" value="15" min="5" max="50"></label>
+        </div>
+        <div id="voc-grafica" class="grafica baja"></div>
+        <img id="voc-nube" class="nube" alt="Nube de palabras de la categoría">
+      </div>
+      <div class="panel">
+        <h2>Palabras similares (Word2Vec)</h2>
+        <div class="controles">
+          <label class="crece">Palabra <input id="voc-palabra" value="universidad"></label>
+          <label>N <input id="voc-palabra-n" type="number" value="10" min="1" max="30"></label>
+          <button id="voc-palabra-boton" class="primario">Consultar</button>
+        </div>
+        <div id="voc-similares"></div>
+        <h3>Vector de la palabra</h3>
+        <div id="voc-vector" class="grafica muy-baja"></div>
+        <div class="controles">
+          <label>Comparar <input id="voc-a" value="película"></label>
+          <label>con <input id="voc-b" value="cine"></label>
+          <button id="voc-comparar">Calcular similitud</button>
+          <span id="voc-similitud" class="resultado-similitud"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  Proyecto de NLP · API: <a id="enlace-docs" href="#">documentación</a>
+</footer>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
